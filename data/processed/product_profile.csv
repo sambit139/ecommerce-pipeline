@@ -1,0 +1,11 @@
+Column,Data Type,Missing Values,Unique Values
+product,object,0,44447
+Unnamed: 1,str,0,6
+Unnamed: 2,str,0,8
+Unnamed: 3,str,0,46
+Unnamed: 4,str,0,144
+Unnamed: 5,str,15,47
+Unnamed: 6,str,21,5
+Unnamed: 7,object,1,14
+Unnamed: 8,str,317,9
+Unnamed: 9,str,7,31136

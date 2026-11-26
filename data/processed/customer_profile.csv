@@ -1,0 +1,16 @@
+Column,Data Type,Missing Values,Unique Values
+customer_id,int64,0,100000
+first_name,str,0,707
+last_name,str,0,173
+username,str,0,100000
+email,str,0,100000
+gender,str,0,2
+birthdate,str,0,13003
+device_type,str,0,2
+device_id,str,0,100000
+device_version,str,0,86
+home_location_lat,float64,0,71427
+home_location_long,float64,0,71427
+home_location,str,0,33
+home_country,str,0,1
+first_join_date,str,0,2223

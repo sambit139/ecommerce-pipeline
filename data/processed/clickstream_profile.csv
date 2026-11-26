@@ -1,0 +1,8 @@
+Column,Data Type,Missing Values,Unique Values
+Unnamed: 0,int64,0,100000
+session_id,str,0,100000
+event_name,str,0,8
+event_time,str,0,100000
+event_id,str,0,100000
+traffic_source,str,0,2
+event_metadata,str,16100,1793
